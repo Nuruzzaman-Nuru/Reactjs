@@ -16,20 +16,51 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
+
       <h1>Vite + React</h1>
+
       <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
+        <h2>Count: {count}</h2>
+
+        <div>
+          <button
+            onClick={() => setCount(count - 1)}
+            style={{
+              marginRight: '10px',
+              padding: '10px 20px',
+              fontSize: '16px',
+              borderRadius: '8px',
+              cursor: 'pointer'
+            }}
+          >
+            ➖ Minus
+          </button>
+
+          <button
+            onClick={() => setCount(count + 1)}
+            style={{
+              padding: '10px 20px',
+              fontSize: '16px',
+              borderRadius: '8px',
+              cursor: 'pointer'
+            }}
+          >
+            ➕ Plus
+          </button>
+        </div>
+
+        <p style={{ marginTop: '20px' }}>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
       </div>
+
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <footer>Made with ❤️ by Md.Nurzaman</footer>
     </>
   )
 }
 
 export default App
+
